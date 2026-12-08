@@ -28,5 +28,5 @@ def prepare_dashboard():
     )
 
 
-st.set_page_config(page_title="SOROT | COPC-Pulse", layout="wide")
+st.set_page_config(page_title="SOROT", layout="wide")
 st.iframe(prepare_dashboard(), height=850)
