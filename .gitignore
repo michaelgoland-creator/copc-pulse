@@ -34,7 +34,6 @@ dist-ssr/
 .venv/
 __pycache__/
 *.py[cod]
-/static/data/
 /.streamlit/secrets.toml
 
 # OS / Editor

@@ -22,6 +22,7 @@ import type {
   NationalRegencyData,
 } from './types/copc';
 import { createNationalDistrictData } from './utils/nationalDemo';
+import { fetchDashboardData } from './utils/dashboardData';
 
 type TabId =
   | 'diagnosis'
@@ -98,9 +99,9 @@ export function App() {
       setError(null);
       try {
         const [regionRes, benchmarkRes, nationalSummaryRes] = await Promise.all([
-          fetch(`${import.meta.env.BASE_URL}data/national/region_index.json`),
-          fetch(`${import.meta.env.BASE_URL}data/benchmark_summary.json`),
-          fetch(`${import.meta.env.BASE_URL}data/national/regency_summary.json`),
+          fetchDashboardData('national/region_index.json'),
+          fetchDashboardData('benchmark_summary.json'),
+          fetchDashboardData('national/regency_summary.json'),
         ]);
 
         if (!regionRes.ok || !benchmarkRes.ok || !nationalSummaryRes.ok) {
@@ -152,8 +153,8 @@ export function App() {
 
     async function loadRegencyData() {
       try {
-        const response = await fetch(
-          `${import.meta.env.BASE_URL}data/national/regencies/${selectedRegencyCode}.json`,
+        const response = await fetchDashboardData(
+          `national/regencies/${selectedRegencyCode}.json`,
         );
         if (!response.ok) {
           throw new Error(
