@@ -1,0 +1,412 @@
+{
+  "metadata": {
+    "seed": 2026,
+    "iterations": 1000,
+    "primary_capacity_pct": 20,
+    "min_floor_pct": 5,
+    "screening_sensitivity_mean": 0.88
+  },
+  "primary_20pct": {
+    "policy_a": {
+      "total_screened": 3000,
+      "detected_cases": {
+        "mean": 576.8,
+        "ui_low": 518.0,
+        "ui_high": 632.0
+      },
+      "yield_pct": {
+        "mean": 19.23,
+        "ui_low": 17.27,
+        "ui_high": 21.07
+      },
+      "nns": {
+        "mean": 5.21,
+        "ui_low": 4.75,
+        "ui_high": 5.79
+      },
+      "outreach_ci": {
+        "mean": -0.0,
+        "ui_low": -0.017,
+        "ui_high": 0.017
+      },
+      "case_detection_ci": {
+        "mean": -0.272,
+        "ui_low": -0.313,
+        "ui_high": -0.232
+      },
+      "concentration_curve": [
+        {
+          "pop_pct": 0,
+          "cum_outreach_pct": 0.0,
+          "cum_cases_pct": 0.0
+        },
+        {
+          "pop_pct": 10,
+          "cum_outreach_pct": 10.0,
+          "cum_cases_pct": 20.23
+        },
+        {
+          "pop_pct": 20,
+          "cum_outreach_pct": 20.01,
+          "cum_cases_pct": 35.53
+        },
+        {
+          "pop_pct": 30,
+          "cum_outreach_pct": 30.0,
+          "cum_cases_pct": 48.33
+        },
+        {
+          "pop_pct": 40,
+          "cum_outreach_pct": 39.98,
+          "cum_cases_pct": 59.07
+        },
+        {
+          "pop_pct": 50,
+          "cum_outreach_pct": 49.98,
+          "cum_cases_pct": 68.43
+        },
+        {
+          "pop_pct": 60,
+          "cum_outreach_pct": 60.01,
+          "cum_cases_pct": 77.55
+        },
+        {
+          "pop_pct": 70,
+          "cum_outreach_pct": 70.01,
+          "cum_cases_pct": 85.27
+        },
+        {
+          "pop_pct": 80,
+          "cum_outreach_pct": 80.02,
+          "cum_cases_pct": 92.16
+        },
+        {
+          "pop_pct": 90,
+          "cum_outreach_pct": 90.02,
+          "cum_cases_pct": 96.83
+        },
+        {
+          "pop_pct": 100,
+          "cum_outreach_pct": 100.0,
+          "cum_cases_pct": 100.0
+        }
+      ],
+      "label": "Policy A: Equal Allocation"
+    },
+    "policy_b": {
+      "total_screened": 3000,
+      "detected_cases": {
+        "mean": 488.2,
+        "ui_low": 439.0,
+        "ui_high": 536.0
+      },
+      "yield_pct": {
+        "mean": 16.27,
+        "ui_low": 14.63,
+        "ui_high": 17.87
+      },
+      "nns": {
+        "mean": 6.16,
+        "ui_low": 5.6,
+        "ui_high": 6.83
+      },
+      "outreach_ci": {
+        "mean": 0.113,
+        "ui_low": 0.097,
+        "ui_high": 0.13
+      },
+      "case_detection_ci": {
+        "mean": -0.148,
+        "ui_low": -0.193,
+        "ui_high": -0.105
+      },
+      "concentration_curve": [
+        {
+          "pop_pct": 0,
+          "cum_outreach_pct": 0.0,
+          "cum_cases_pct": 0.0
+        },
+        {
+          "pop_pct": 10,
+          "cum_outreach_pct": 6.34,
+          "cum_cases_pct": 13.8
+        },
+        {
+          "pop_pct": 20,
+          "cum_outreach_pct": 14.34,
+          "cum_cases_pct": 27.06
+        },
+        {
+          "pop_pct": 30,
+          "cum_outreach_pct": 22.82,
+          "cum_cases_pct": 38.96
+        },
+        {
+          "pop_pct": 40,
+          "cum_outreach_pct": 32.03,
+          "cum_cases_pct": 49.75
+        },
+        {
+          "pop_pct": 50,
+          "cum_outreach_pct": 41.83,
+          "cum_cases_pct": 59.83
+        },
+        {
+          "pop_pct": 60,
+          "cum_outreach_pct": 52.13,
+          "cum_cases_pct": 70.38
+        },
+        {
+          "pop_pct": 70,
+          "cum_outreach_pct": 63.01,
+          "cum_cases_pct": 79.52
+        },
+        {
+          "pop_pct": 80,
+          "cum_outreach_pct": 74.7,
+          "cum_cases_pct": 88.84
+        },
+        {
+          "pop_pct": 90,
+          "cum_outreach_pct": 87.01,
+          "cum_cases_pct": 95.56
+        },
+        {
+          "pop_pct": 100,
+          "cum_outreach_pct": 100.0,
+          "cum_cases_pct": 100.0
+        }
+      ],
+      "label": "Policy B: Passive Clinic-Volume"
+    },
+    "policy_c": {
+      "total_screened": 3000,
+      "detected_cases": {
+        "mean": 674.4,
+        "ui_low": 613.0,
+        "ui_high": 733.0
+      },
+      "yield_pct": {
+        "mean": 22.48,
+        "ui_low": 20.43,
+        "ui_high": 24.43
+      },
+      "nns": {
+        "mean": 4.46,
+        "ui_low": 4.09,
+        "ui_high": 4.89
+      },
+      "outreach_ci": {
+        "mean": -0.124,
+        "ui_low": -0.14,
+        "ui_high": -0.109
+      },
+      "case_detection_ci": {
+        "mean": -0.373,
+        "ui_low": -0.406,
+        "ui_high": -0.34
+      },
+      "concentration_curve": [
+        {
+          "pop_pct": 0,
+          "cum_outreach_pct": 0.0,
+          "cum_cases_pct": 0.0
+        },
+        {
+          "pop_pct": 10,
+          "cum_outreach_pct": 14.2,
+          "cum_cases_pct": 25.79
+        },
+        {
+          "pop_pct": 20,
+          "cum_outreach_pct": 26.34,
+          "cum_cases_pct": 42.53
+        },
+        {
+          "pop_pct": 30,
+          "cum_outreach_pct": 38.0,
+          "cum_cases_pct": 56.01
+        },
+        {
+          "pop_pct": 40,
+          "cum_outreach_pct": 48.8,
+          "cum_cases_pct": 66.7
+        },
+        {
+          "pop_pct": 50,
+          "cum_outreach_pct": 58.99,
+          "cum_cases_pct": 75.39
+        },
+        {
+          "pop_pct": 60,
+          "cum_outreach_pct": 68.57,
+          "cum_cases_pct": 83.25
+        },
+        {
+          "pop_pct": 70,
+          "cum_outreach_pct": 77.48,
+          "cum_cases_pct": 89.87
+        },
+        {
+          "pop_pct": 80,
+          "cum_outreach_pct": 85.67,
+          "cum_cases_pct": 94.83
+        },
+        {
+          "pop_pct": 90,
+          "cum_outreach_pct": 93.18,
+          "cum_cases_pct": 97.91
+        },
+        {
+          "pop_pct": 100,
+          "cum_outreach_pct": 100.0,
+          "cum_cases_pct": 100.0
+        }
+      ],
+      "label": "Policy C: COPC-Pulse Equity-Weighted (5% Floor)"
+    }
+  },
+  "comparisons_20pct": {
+    "rel_yield_gain_c_vs_a_pct": 16.9,
+    "rel_yield_gain_c_vs_b_pct": 38.2,
+    "extra_cases_c_vs_a": 97.6,
+    "extra_cases_c_vs_b": 186.2
+  },
+  "sensitivity_analysis": [
+    {
+      "capacity_pct": 10,
+      "policy_a": {
+        "yield_mean": 19.21,
+        "yield_ui_low": 16.93,
+        "yield_ui_high": 21.53,
+        "nns_mean": 5.22,
+        "outreach_ci_mean": 0.001,
+        "detected_cases_mean": 288.2
+      },
+      "policy_b": {
+        "yield_mean": 16.21,
+        "yield_ui_low": 14.2,
+        "yield_ui_high": 18.13,
+        "nns_mean": 6.19,
+        "outreach_ci_mean": 0.115,
+        "detected_cases_mean": 243.2
+      },
+      "policy_c": {
+        "yield_mean": 21.41,
+        "yield_ui_low": 19.07,
+        "yield_ui_high": 23.73,
+        "nns_mean": 4.69,
+        "outreach_ci_mean": -0.083,
+        "detected_cases_mean": 321.1
+      }
+    },
+    {
+      "capacity_pct": 15,
+      "policy_a": {
+        "yield_mean": 19.16,
+        "yield_ui_low": 16.89,
+        "yield_ui_high": 21.11,
+        "nns_mean": 5.24,
+        "outreach_ci_mean": 0.001,
+        "detected_cases_mean": 431.1
+      },
+      "policy_b": {
+        "yield_mean": 16.2,
+        "yield_ui_low": 14.27,
+        "yield_ui_high": 18.05,
+        "nns_mean": 6.2,
+        "outreach_ci_mean": 0.113,
+        "detected_cases_mean": 364.5
+      },
+      "policy_c": {
+        "yield_mean": 22.02,
+        "yield_ui_low": 19.82,
+        "yield_ui_high": 24.22,
+        "nns_mean": 4.55,
+        "outreach_ci_mean": -0.111,
+        "detected_cases_mean": 495.5
+      }
+    },
+    {
+      "capacity_pct": 20,
+      "policy_a": {
+        "yield_mean": 19.1,
+        "yield_ui_low": 16.97,
+        "yield_ui_high": 20.97,
+        "nns_mean": 5.25,
+        "outreach_ci_mean": 0.001,
+        "detected_cases_mean": 573.1
+      },
+      "policy_b": {
+        "yield_mean": 16.26,
+        "yield_ui_low": 14.57,
+        "yield_ui_high": 17.83,
+        "nns_mean": 6.17,
+        "outreach_ci_mean": 0.113,
+        "detected_cases_mean": 487.8
+      },
+      "policy_c": {
+        "yield_mean": 22.44,
+        "yield_ui_low": 20.37,
+        "yield_ui_high": 24.43,
+        "nns_mean": 4.47,
+        "outreach_ci_mean": -0.124,
+        "detected_cases_mean": 673.2
+      }
+    },
+    {
+      "capacity_pct": 25,
+      "policy_a": {
+        "yield_mean": 19.22,
+        "yield_ui_low": 17.28,
+        "yield_ui_high": 20.96,
+        "nns_mean": 5.22,
+        "outreach_ci_mean": 0.0,
+        "detected_cases_mean": 720.6
+      },
+      "policy_b": {
+        "yield_mean": 16.26,
+        "yield_ui_low": 14.64,
+        "yield_ui_high": 17.76,
+        "nns_mean": 6.17,
+        "outreach_ci_mean": 0.113,
+        "detected_cases_mean": 609.6
+      },
+      "policy_c": {
+        "yield_mean": 22.64,
+        "yield_ui_low": 20.51,
+        "yield_ui_high": 24.4,
+        "nns_mean": 4.42,
+        "outreach_ci_mean": -0.132,
+        "detected_cases_mean": 849.2
+      }
+    },
+    {
+      "capacity_pct": 30,
+      "policy_a": {
+        "yield_mean": 19.2,
+        "yield_ui_low": 17.33,
+        "yield_ui_high": 20.87,
+        "nns_mean": 5.22,
+        "outreach_ci_mean": 0.0,
+        "detected_cases_mean": 863.9
+      },
+      "policy_b": {
+        "yield_mean": 16.27,
+        "yield_ui_low": 14.73,
+        "yield_ui_high": 17.6,
+        "nns_mean": 6.16,
+        "outreach_ci_mean": 0.113,
+        "detected_cases_mean": 732.3
+      },
+      "policy_c": {
+        "yield_mean": 22.77,
+        "yield_ui_low": 20.67,
+        "yield_ui_high": 24.49,
+        "nns_mean": 4.4,
+        "outreach_ci_mean": -0.138,
+        "detected_cases_mean": 1024.5
+      }
+    }
+  ]
+}

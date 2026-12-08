@@ -1,0 +1,16 @@
+kalurahan_id,kalurahan_name,cluster_region,urban_rural,pop_adult_est,poverty_rate_pct,dist_puskesmas_km,htn_prev_pct,dm_prev_pct,undiagnosed_gap_pct,posbindu_coverage_pct,risk_burden_score,access_barrier_score,deprivation_score,cv_sgi,target_high_risk_prev,synthetic_n
+DIY-01,Kalurahan Gondomanan-Sim,Kota Yogyakarta,Urban,425,6.4,1.2,30.2,5.8,44.0,68.5,0.2267,0.0,0.0,0.0907,0.15532,1618
+DIY-02,Kalurahan Kotagede-Sim,Kota Yogyakarta,Urban,512,7.1,1.6,31.0,5.5,46.5,64.0,0.2808,0.0648,0.0427,0.1457,0.16655,1949
+DIY-03,Kalurahan Depok-Sim,Sleman,Peri-Urban,74,7.8,2.1,29.8,5.2,48.0,61.5,0.1892,0.1139,0.0854,0.1369,0.16502,282
+DIY-04,Kalurahan Mlati-Sim,Sleman,Peri-Urban,635,8.5,2.5,30.5,5.0,50.5,58.0,0.2467,0.1685,0.128,0.1897,0.17619,2418
+DIY-05,Kalurahan Cangkringan-Sim,Sleman,Rural-Highland,39,13.2,6.8,32.4,4.2,62.0,41.0,0.4349,0.5445,0.4146,0.4682,0.22355,149
+DIY-06,Kalurahan Kasihan-Sim,Bantul,Peri-Urban,68,9.4,2.8,31.2,4.9,52.0,55.5,0.3018,0.2082,0.1829,0.2393,0.18454,259
+DIY-07,Kalurahan Imogiri-Sim,Bantul,Rural,485,14.6,5.9,33.1,4.5,64.5,39.5,0.5423,0.5175,0.5,0.523,0.23868,1846
+DIY-08,Kalurahan Dlingo-Sim,Bantul,Rural-Remote,36,18.9,9.4,34.0,4.1,71.0,31.0,0.6423,0.769,0.7622,0.7166,0.26655,137
+DIY-09,Kalurahan Wates-Sim,Kulon Progo,Peri-Urban,505,11.8,3.1,31.5,4.8,54.0,52.0,0.3364,0.2581,0.3293,0.3072,0.19275,1923
+DIY-10,Kalurahan Samigaluh-Sim,Kulon Progo,Rural-Remote,345,19.8,10.8,34.6,4.0,73.5,28.5,0.7031,0.8604,0.8171,0.7867,0.27964,1313
+DIY-11,Kalurahan Girimulyo-Sim,Kulon Progo,Rural-Highland,37,17.5,8.6,33.8,4.3,68.0,34.0,0.6121,0.7007,0.6768,0.6593,0.25513,141
+DIY-12,Kalurahan Wonosari-Sim,Gunungkidul,Peri-Urban,55,13.5,2.9,32.0,4.7,56.5,49.0,0.3905,0.2793,0.4329,0.3622,0.20396,209
+DIY-13,Kalurahan Tepus-Sim,Gunungkidul,Rural-Remote,41,21.4,11.5,35.2,3.9,75.0,26.0,0.7515,0.9188,0.9146,0.8508,0.28913,156
+DIY-14,Kalurahan Girisubo-Sim,Gunungkidul,Rural-Remote,325,22.8,12.9,35.8,3.8,76.5,24.5,0.8,1.0,1.0,0.92,0.29878,1237
+DIY-15,Kalurahan Rongkop-Sim,Gunungkidul,Rural-Remote,358,20.5,10.2,34.9,4.0,72.5,29.0,0.7108,0.8271,0.8598,0.7888,0.27798,1363
